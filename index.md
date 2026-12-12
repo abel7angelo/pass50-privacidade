@@ -5,7 +5,7 @@ lang: pt-BR
 
 # Política de Privacidade do Pass50+
 
-Última atualização: 9 de novembro de 2026
+Última atualização: 12 de dezembro de 2026
 
 O Pass50+ é um cofre de senhas. Esta política explica quais dados o aplicativo usa, onde eles ficam e quem pode vê-los. Ela vale para as versões de Android e iPhone.
 
@@ -30,7 +30,8 @@ Só nas situações abaixo, e sempre para contas ou lugares que são seus:
   - A senha mestra e o código do Kit de Emergência nunca são enviados.
 - **Login com a conta Google (Android).** Serve para acessar a área privada do Drive. O Google informa ao aplicativo o seu e-mail e o seu nome. O Pass50+ não guarda nem envia esses dados a ninguém.
 - **Chave do cofre sem senha mestra (Android).** Fica no Google Block Store da sua conta, para que um celular novo restaurado do seu backup do Google consiga abrir o cofre. Sem bloqueio de tela no celular, a chave não é enviada à conta e fica só no aparelho.
-- **Cópia em arquivo e Kit de Emergência.** Vão para o lugar que você escolher: a pasta do celular, um pendrive, o Drive ou outro aplicativo. A partir daí, quem cuida do arquivo é você e o serviço escolhido.
+- **Cópia em arquivo.** No Android, o arquivo do cofre, já criptografado, é salvo na pasta Download › Pass50+ do celular. Essa pasta é compartilhada: continua lá se você desinstalar o aplicativo, e aplicativos com permissão para acessar todos os arquivos conseguem copiá-la, como acontece com qualquer arquivo da pasta Download. No iPhone, a cópia vai para o lugar que você escolher.
+- **Kit de Emergência.** O PDF vai para o lugar que você escolher: a pasta do celular, um pendrive, o Drive, a impressora ou outro aplicativo. A partir daí, quem cuida do arquivo é você e o serviço escolhido.
 - **Preenchimento automático (Android).** Ao conferir se um aplicativo pertence ao site de uma senha, o celular consulta o endereço público `/.well-known/assetlinks.json` desse site. O site fica sabendo que o seu aparelho fez a consulta, como acontece ao abrir qualquer página. Nenhuma senha é enviada nessa consulta.
 
 O backup automático do Android fica desligado para o Pass50+, e o arquivo do cofre não passa para outro celular na transferência entre aparelhos. No iPhone, o backup do aparelho (iCloud ou computador) inclui o arquivo do cofre, que continua criptografado.
@@ -54,11 +55,11 @@ Desligar o preenchimento nos Ajustes do Pass50+ apaga essa cópia.
 
 ## 5. Permissões
 
-Internet, para a cópia na nuvem e a conferência de sites; biometria, para o rosto e a digital; vibração; e detecção de captura de tela. O aplicativo não pede acesso a fotos, contatos, localização, câmera ou microfone.
+Internet, para a cópia na nuvem e a conferência de sites; biometria, para o rosto e a digital; vibração; detecção de captura de tela; e, só no Android 9 ou anterior, armazenamento, para salvar a cópia em arquivo na pasta Download. O aplicativo não pede acesso a fotos, contatos, localização, câmera ou microfone.
 
 ## 6. Como apagar seus dados
 
-- **No celular:** desinstalar o aplicativo apaga o cofre, as preferências e a cópia do preenchimento.
+- **No celular:** desinstalar o aplicativo apaga o cofre, as preferências e a cópia do preenchimento. As cópias em arquivo da pasta Download › Pass50+ (Android) continuam lá: apague essa pasta pelo aplicativo de arquivos do celular.
 - **No Google Drive:** abra o Google Drive no navegador, vá em Configurações → Gerenciar apps e use "Excluir dados ocultos do app" no Pass50+.
 - **No Google Block Store:** a chave do cofre sem senha mestra é apagada quando o cofre passa a usar senha mestra. Ela também pode permanecer no backup do seu celular na conta Google, de onde sai ao apagar esse backup nas configurações da conta.
 - **No iCloud:** em Ajustes do iPhone → seu nome → iCloud → Gerenciar Armazenamento, apague os dados do Pass50+.
