@@ -16,7 +16,7 @@ O Pass50+ é um cofre de senhas. Esta política explica quais dados o aplicativo
 Nomes de contas, usuários, senhas, sites e observações que você digita ficam num arquivo do cofre, no armazenamento privado do aplicativo no seu celular. Esse arquivo é criptografado com AES-256-GCM. A chave que abre o cofre é protegida de um destes jeitos:
 
 - **Com senha mestra:** a chave é derivada da sua senha mestra com Argon2id. A senha mestra nunca é gravada nem enviada.
-- **Sem senha mestra (só Android):** a chave fica guardada no Google Block Store da sua conta Google, criptografada de ponta a ponta pelo Google, e numa área do celular que só abre com o seu rosto, a sua digital, o seu PIN ou o seu padrão.
+- **Sem senha mestra (só Android 11 ou mais novo):** a chave fica guardada no Google Block Store da sua conta Google, criptografada de ponta a ponta pelo Google, e numa área do celular que só abre com o seu rosto, a sua digital, o seu PIN ou o seu padrão.
 
 O desenvolvedor não tem acesso a esse arquivo, à senha mestra nem à chave.
 
@@ -52,6 +52,8 @@ Desligar o preenchimento nos Ajustes do Pass50+ apaga essa cópia.
 - **Área de transferência.** Uma senha copiada é apagada sozinha depois de 30 segundos.
 - **Ouvir letra por letra.** Usa a voz do próprio celular. No Android, o aplicativo escolhe só vozes geradas no aparelho, para a senha soletrada não sair dele.
 - **Capturas de tela.** São bloqueadas nas telas do aplicativo.
+- **Importar senhas.** O arquivo CSV exportado de outro gerenciador é lido só no celular, as senhas entram criptografadas no cofre e a cópia de trabalho é apagada. Nada é enviado. O arquivo original fica onde você o guardou, sem proteção: o aplicativo pede que você o apague.
+- **Criar senha forte.** A senha é sorteada no próprio celular e só é guardada quando você salva.
 
 ## 5. Permissões
 
