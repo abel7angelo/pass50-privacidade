@@ -5,7 +5,7 @@ lang: pt-BR
 
 # Política de Privacidade do Pass50+
 
-Última atualização: 12 de dezembro de 2026
+Última atualização: 25 de dezembro de 2026
 
 O Pass50+ é um cofre de senhas. Esta política explica quais dados o aplicativo usa, onde eles ficam e quem pode vê-los. Ela vale para as versões de Android e iPhone.
 
@@ -28,7 +28,7 @@ Só nas situações abaixo, e sempre para contas ou lugares que são seus:
   - No Android, o arquivo do cofre, já criptografado, é enviado para uma área privada do aplicativo no seu Google Drive. Essa área não aparece nos seus arquivos e só o Pass50+ a acessa.
   - No iPhone, quando essa opção existe, o arquivo vai para o seu iCloud.
   - A senha mestra e o código do Kit de Emergência nunca são enviados.
-- **Login com a conta Google (Android).** Serve para acessar a área privada do Drive. O Google informa ao aplicativo o seu e-mail e o seu nome. O Pass50+ não guarda nem envia esses dados a ninguém.
+- **Login com a conta Google (Android).** Serve para acessar a área privada do Drive. O Google informa ao aplicativo o seu e-mail e o seu nome. O Pass50+ não guarda nem envia esses dados a ninguém. Ele guarda no celular só um código calculado a partir do identificador da conta, que não mostra o e-mail nem o nome, para não enviar a cópia a outra conta por engano. Desligar a cópia automática encerra esse login no aplicativo.
 - **Chave do cofre sem senha mestra (Android).** Fica no Google Block Store da sua conta, para que um celular novo restaurado do seu backup do Google consiga abrir o cofre. Sem bloqueio de tela no celular, a chave não é enviada à conta e fica só no aparelho.
 - **Cópia em arquivo.** No Android, o arquivo do cofre, já criptografado, é salvo na pasta Download › Pass50+ do celular. Essa pasta é compartilhada e continua lá se você desinstalar o aplicativo. No Android 10 ou anterior, qualquer aplicativo com permissão de armazenamento consegue ler os arquivos dela; no Android 11 ou mais novo, só aplicativos com permissão para acessar todos os arquivos. O arquivo continua criptografado e não abre sem a senha mestra, o Kit ou a chave guardada na sua conta. No iPhone, a cópia vai para o lugar que você escolher.
 - **Kit de Emergência.** O PDF vai para o lugar que você escolher: a pasta do celular, um pendrive, o Drive, a impressora ou outro aplicativo. A partir daí, quem cuida do arquivo é você e o serviço escolhido.
