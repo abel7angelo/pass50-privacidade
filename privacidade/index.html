@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade do Pass50+</title>
+<meta name="description" content="Quais dados o Pass50+ usa, onde eles ficam e quem pode vê-los.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3F5F8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F141A" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="../icone.png">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="marca" href="../index.html"><img src="../icone.png" alt="" width="48" height="48">Pass50+</a>
+  </div>
+</header>
+
+<main class="wrap">
+<article class="politica">
+<h1>Política de Privacidade do Pass50+</h1>
+<p>Última atualização: 25 de dezembro de 2026</p>
+<p>O Pass50+ é um cofre de senhas. Esta política explica quais dados o aplicativo usa, onde eles ficam e quem pode vê-los. Ela vale para as versões de Android e iPhone.</p>
+<p><strong>Resumo:</strong> suas senhas ficam no seu celular, criptografadas. O desenvolvedor do Pass50+ não tem servidores e não recebe suas senhas. O aplicativo não envia nenhum dado ao desenvolvedor e não tem anúncios, rastreamento nem análise de uso. O desenvolvedor só recebe o que está na seção 7, como o e-mail que você mandar pedindo ajuda.</p>
+<h2>1. O que você guarda no aplicativo</h2>
+<p>Nomes de contas, usuários, senhas, sites e observações que você digita ficam num arquivo do cofre, no armazenamento privado do aplicativo no seu celular. Esse arquivo é criptografado com AES-256-GCM. A chave que abre o cofre é protegida de um destes jeitos:</p>
+<ul>
+<li><strong>Com senha mestra:</strong> a chave é derivada da sua senha mestra com Argon2id. A senha mestra nunca é gravada nem enviada. No Android 11 ou mais novo, se você ligar a opção <strong>Recuperar com a conta Google</strong>, uma cópia dessa chave também fica guardada no Google Block Store e na área protegida pelo bloqueio do aparelho (Android Keystore). Desligar a opção apaga essas cópias; a seção 6 explica o que pode sobrar no backup do Google.
+</li>
+<li><strong>Sem senha mestra (só Android 11 ou mais novo):</strong> a chave fica guardada no Google Block Store da sua conta Google, criptografada de ponta a ponta pelo Google, e numa área do celular que só abre com o seu rosto, a sua digital, o seu PIN ou o seu padrão.
+</li></ul>
+<p>O desenvolvedor não tem acesso a esse arquivo, à senha mestra nem à chave.</p>
+<h2>2. Quando algum dado sai do celular</h2>
+<p>Só nas situações abaixo, e sempre para contas ou lugares que são seus:</p>
+<ul>
+<li><strong>Cópia automática na nuvem.</strong>
+<ul>
+<li>No Android, o arquivo do cofre, já criptografado, é enviado para uma área privada do aplicativo no seu Google Drive. Essa área não aparece nos seus arquivos e só o Pass50+ a acessa.
+</li>
+<li>No iPhone, quando essa opção existe, o arquivo vai para o seu iCloud.
+</li>
+<li>A senha mestra e o código do Kit de Emergência nunca são enviados.
+</li></ul>
+</li>
+<li><strong>Login com a conta Google (Android).</strong> Serve para acessar a área privada do Drive. O Google informa ao aplicativo o seu e-mail e o seu nome. O componente de login do Google guarda esses dados no celular enquanto a cópia automática estiver ligada, e o Pass50+ não os envia a ninguém. O Pass50+ guarda, também só no celular, um código calculado a partir do identificador da conta, que não mostra o e-mail nem o nome, para não enviar a cópia a outra conta por engano. Desligar a cópia automática encerra esse login no aplicativo.
+</li>
+<li><strong>Chave do cofre no Google Block Store (Android).</strong> No modo sem senha mestra, ou num cofre com senha mestra <strong>se você ligar a recuperação com a conta Google</strong>, a chave do cofre fica no Google Block Store (criptografado de ponta a ponta com o bloqueio de tela) e numa cópia local protegida pelo Android Keystore, para que você consiga recuperar o acesso neste celular ou num celular novo restaurado do seu backup do Google. O Block Store usa a conta Google configurada para o backup do aparelho, que pode ser diferente da conta escolhida para a cópia no Google Drive; o aplicativo não consegue conferir se são a mesma conta. Se você recuperar o cofre com a conta Google num celular novo, a opção continua ligada nele. Se restaurar uma cópia com a senha mestra ou o Kit, o aplicativo não liga a opção sozinho; as chaves que vieram no backup do Google continuam guardadas até o Google Drive receber o cofre deste celular, porque ainda podem ser a única forma de abrir uma cópia mais nova. Sem bloqueio de tela no celular, a chave não é enviada à nuvem e fica só no aparelho.
+</li>
+<li><strong>Cópia em arquivo.</strong> No Android, o arquivo do cofre, já criptografado, é salvo na pasta Download › Pass50+ do celular. Essa pasta é compartilhada e continua lá se você desinstalar o aplicativo. No Android 10 ou anterior, qualquer aplicativo com permissão de armazenamento consegue ler os arquivos dela; no Android 11 ou mais novo, só aplicativos com permissão para acessar todos os arquivos. O arquivo continua criptografado e não abre sem a senha mestra, o Kit ou a chave guardada na sua conta. No iPhone, a cópia vai para o lugar que você escolher.
+</li>
+<li><strong>Kit de Emergência.</strong> O PDF vai para o lugar que você escolher: a pasta do celular, um pendrive, o Drive, a impressora ou outro aplicativo. A partir daí, quem cuida do arquivo é você e o serviço escolhido.
+</li>
+<li><strong>Preenchimento automático (Android).</strong> Ao conferir se um aplicativo pertence ao site de uma senha, o celular consulta o endereço público <code>/.well-known/assetlinks.json</code> desse site. O site fica sabendo que o seu aparelho fez a consulta, como acontece ao abrir qualquer página. Nenhuma senha é enviada nessa consulta.
+</li></ul>
+<p>O backup automático do Android fica desligado para o Pass50+, e o arquivo do cofre não passa para outro celular na transferência entre aparelhos. No iPhone, o backup do aparelho (iCloud ou computador) inclui o arquivo do cofre, que continua criptografado.</p>
+<h2>3. Preenchimento automático (Android)</h2>
+<p>Se você ligar o Pass50+ como serviço de preenchimento nos ajustes do celular, o Android mostra ao aplicativo a estrutura da tela de outros aplicativos e sites quando um campo de login aparece. O Pass50+ usa isso só para achar os campos de usuário e senha e descobrir qual site ou aplicativo está pedindo a senha. Tudo é feito no celular, e nada disso é guardado ou enviado.</p>
+<p>Para o preenchimento funcionar com o cofre trancado, o Pass50+ guarda uma cópia separada das senhas no celular. Os usuários e as senhas dessa cópia são criptografados com uma chave do próprio Android:</p>
+<ul>
+<li>no cofre com senha mestra, só o seu rosto ou a sua digital abrem essa chave;
+</li>
+<li>no cofre sem senha mestra, o PIN e o padrão também valem.
+</li></ul>
+<p>Desligar o preenchimento nos Ajustes do Pass50+ apaga essa cópia.</p>
+<h2>4. Outros recursos do celular</h2>
+<ul>
+<li><strong>Rosto e digital.</strong> Quem confere é o próprio celular. O Pass50+ nunca recebe nem guarda dados biométricos.
+</li>
+<li><strong>Área de transferência.</strong> Uma senha copiada é apagada sozinha depois de 30 segundos.
+</li>
+<li><strong>Ouvir letra por letra.</strong> Usa a voz do próprio celular. No Android, o aplicativo escolhe só vozes geradas no aparelho, para a senha soletrada não sair dele.
+</li>
+<li><strong>Capturas de tela.</strong> São bloqueadas nas telas do aplicativo.
+</li>
+<li><strong>Importar senhas.</strong> O arquivo CSV exportado de outro gerenciador é lido só no celular, as senhas entram criptografadas no cofre e a cópia de trabalho é apagada. Nada é enviado. O arquivo original fica onde você o guardou, sem proteção: o aplicativo pede que você o apague.
+</li>
+<li><strong>Exportar senhas.</strong> Se você pedir, o aplicativo cria um arquivo CSV com todas as senhas, <strong>sem criptografia</strong>, e guarda no lugar que você escolher. Quem abrir esse arquivo lê as senhas. Apague-o depois de usar.
+</li>
+<li><strong>Aceite dos Termos de Uso.</strong> O aplicativo guarda no celular a data, a hora, a versão do aplicativo e a versão dos textos que você aceitou. Esse registro não é enviado a ninguém.
+</li>
+<li><strong>Criar senha forte.</strong> A senha é sorteada no próprio celular e só é guardada quando você salva.
+</li></ul>
+<h2>5. Permissões</h2>
+<p>Internet, para a cópia na nuvem e a conferência de sites; biometria, para o rosto e a digital; vibração; detecção de captura de tela; e, só no Android 9 ou anterior, armazenamento, para salvar a cópia em arquivo na pasta Download. O aplicativo não pede acesso a fotos, contatos, localização, câmera ou microfone.</p>
+<h2>6. Como apagar seus dados</h2>
+<p>Em <strong>Ajustes → Apagar todas as senhas</strong>, o aplicativo apaga de uma vez o cofre do celular, as preferências, o registro de aceite, a cópia do preenchimento, as chaves e as cópias que estão na área do Pass50+ na conta ligada à cópia automática. Se preferir, ou se não conseguir abrir o cofre, faça por partes:</p>
+<ul>
+<li><strong>No celular:</strong> desinstalar o aplicativo apaga o cofre, as preferências e a cópia do preenchimento. As cópias em arquivo da pasta Download › Pass50+ (Android) continuam lá: apague essa pasta pelo aplicativo de arquivos do celular.
+</li>
+<li><strong>Cópias em outra conta:</strong> se você já usou outra conta Google na cópia automática, apague também a cópia que ficou nela.
+</li>
+<li><strong>No Google Drive:</strong> abra o Google Drive no navegador, vá em Configurações → Gerenciar apps e use &quot;Excluir dados ocultos do app&quot; no Pass50+.
+</li>
+<li><strong>No Google Block Store:</strong> num cofre com senha mestra, desligue em Ajustes → Recuperar com a conta Google → Desligar para apagar a chave do aparelho e do Block Store. Se a opção já estiver desligada e houver chaves vindas do backup de outro celular, elas saem quando o Google Drive receber o cofre deste celular; sem a cópia no Drive, ligue e desligue a opção para apagá-las. No modo sem senha mestra, a chave é apagada quando o cofre passa a usar senha mestra (sem recuperação ligada). Em ambos os casos, uma cópia anterior da chave pode permanecer no backup do seu celular na conta Google, de onde sai ao apagar esse backup nas configurações da conta. Enquanto existir, ela ainda abre o cofre para quem a obtiver junto com uma cópia dele: para impedir isso, troque a senha mestra depois de desligar. Cópias antigas em arquivo continuam abrindo com a chave antiga. O Google também pode manter a chave guardada depois de você desinstalar o aplicativo: desligue a opção antes de desinstalar.
+</li>
+<li><strong>No iCloud:</strong> em Ajustes do iPhone → seu nome → iCloud → Gerenciar Armazenamento, apague os dados do Pass50+.
+</li></ul>
+<p>Para apagar mensagens que você enviou ao desenvolvedor, peça pelo contato no fim desta política.</p>
+<h2>7. Dados que chegam ao desenvolvedor</h2>
+<p>O aplicativo não envia nada ao desenvolvedor. Estes dados chegam por outros caminhos:</p>
+<ul>
+<li><strong>Mensagens que você envia.</strong> Se você escrever para o contato, o desenvolvedor recebe o seu e-mail e o que você escrever. O botão Ajuda coloca no assunto a versão do aplicativo e do sistema. Isso serve só para responder e resolver o pedido (LGPD, art. 7º, V e IX), e fica guardado enquanto for necessário para isso ou para cumprir a lei. <strong>Nunca envie senhas, a senha mestra nem o código do Kit.</strong>
+</li>
+<li><strong>Lojas de aplicativos.</strong> O Google e a Apple mostram ao desenvolvedor números de instalação, as avaliações que você publica e, se o seu celular estiver configurado para compartilhar diagnósticos, relatórios de falha. O Pass50+ não coloca senhas nesses relatórios.
+</li>
+<li><strong>Teste fechado.</strong> Quem participa do teste antes do lançamento informa o e-mail da conta Google, usado só para liberar o acesso ao teste.
+</li>
+<li><strong>Site.</strong> A página do Pass50+ fica no GitHub Pages, que registra o endereço IP de quem a visita por segurança. A página não usa cookies nem ferramentas de análise.
+</li></ul>
+<p>O desenvolvedor não vende dados, não envia publicidade e não usa dados pessoais para treinar inteligência artificial. O aplicativo não se conecta a serviços de inteligência artificial.</p>
+<h2>8. Empresas envolvidas</h2>
+<ul>
+<li><strong>Google</strong> (Drive, Block Store, login, Play Store e o e-mail de contato): cópia do cofre já criptografada, chave do cofre nos casos da seção 2, nome e e-mail da conta, e as mensagens enviadas ao contato.
+</li>
+<li><strong>Apple</strong> (iCloud e App Store, no iPhone): cópia do cofre já criptografada.
+</li>
+<li><strong>GitHub</strong> (site): endereço IP de quem visita a página.
+</li>
+<li><strong>Sites das suas contas</strong> (preenchimento automático no Android): a consulta explicada na seção 2.
+</li></ul>
+<p>Essas empresas podem guardar dados fora do Brasil e seguem as próprias políticas de privacidade. Nenhuma outra empresa recebe dados pelo aplicativo.</p>
+<h2>9. Crianças e adolescentes</h2>
+<p>O Pass50+ é feito para adultos, não é voltado a crianças nem a adolescentes e não pergunta a idade de ninguém. Se um menor de 18 anos tiver enviado dados ao contato, o responsável pode pedir que sejam apagados.</p>
+<h2>10. Seus direitos (LGPD)</h2>
+<p>No aplicativo, você mesmo pode ver, corrigir, exportar (Ajustes → Exportar senhas) e apagar tudo o que guardou. O desenvolvedor não tem acesso a esses dados e não consegue fazer isso por você.</p>
+<p>Sobre os dados da seção 7, você pode pedir ao desenvolvedor, sem custo:</p>
+<ul>
+<li>a confirmação de que ele trata dados seus e o acesso a eles;
+</li>
+<li>a correção de dados incompletos ou errados;
+</li>
+<li>a eliminação, o bloqueio ou a anonimização do que for desnecessário ou irregular;
+</li>
+<li>a portabilidade;
+</li>
+<li>a informação de com quem os dados foram compartilhados;
+</li>
+<li>a oposição a um uso que não siga a lei.
+</li></ul>
+<p>Peça pelo contato no fim desta política. Você também pode reclamar à Agência Nacional de Proteção de Dados (ANPD), em gov.br/anpd.</p>
+<h2>11. Segurança e incidentes</h2>
+<p>Se um incidente de segurança puder causar risco ou dano relevante a você, o desenvolvedor comunicará a ANPD e os afetados, como manda a LGPD. Como ele não tem o contato de quem usa o aplicativo, o aviso também será publicado no site e na página da loja. Se você achar uma falha de segurança, escreva para o contato.</p>
+<h2>12. Mudanças nesta política</h2>
+<p>Se esta política mudar, a nova versão aparecerá no aplicativo e no site, com a data de atualização no topo.</p>
+<h2>Contato</h2>
+<p>Responsável pelos dados e canal para pedidos sobre privacidade:</p>
+<p>Abel Angelo</p>
+<p><a href="mailto:abelangelodev@gmail.com">abelangelodev@gmail.com</a></p>
+</article>
+</main>
+</body>
+</html>

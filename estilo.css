@@ -1,0 +1,68 @@
+:root {
+  --bg: #F3F5F8; --surface: #FFFFFF; --text: #1F2933; --soft: #515C6B;
+  --line: #DDE2E9; --primary: #0F4C81; --primary-soft: #E1ECF7;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0F141A; --surface: #1A2129; --text: #E6EAEF; --soft: #AEB8C4;
+    --line: #2C3641; --primary: #9CC7F5; --primary-soft: #1F3348;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 1.25rem/1.55 Roboto, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.wrap { max-width: 66rem; margin: 0 auto; padding: 0 1.25rem; }
+h1, h2, h3, p, ul, dl, dd { margin: 0; }
+h1, h2, h3, dt { font-weight: 600; text-wrap: balance; }
+h1 { font-size: clamp(2.1rem, 1.5rem + 2.8vw, 3.4rem); line-height: 1.12; letter-spacing: -0.02em; }
+h2 { font-size: clamp(1.65rem, 1.4rem + 1.1vw, 2.15rem); line-height: 1.22; letter-spacing: -0.01em; }
+h3, dt { font-size: 1.25rem; line-height: 1.35; }
+a { color: var(--primary); text-underline-offset: 0.18em; }
+a:focus-visible { outline: 3px solid var(--primary); outline-offset: 4px; border-radius: 6px; }
+
+header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1.5rem; padding-block: 1rem; }
+.marca { display: flex; align-items: center; gap: 0.75rem; font-size: 1.5rem; font-weight: 600; }
+.marca img { width: 3rem; height: 3rem; border-radius: 0.7rem; }
+header a { display: inline-flex; align-items: center; min-height: 3.75rem; }
+
+.abertura { display: grid; gap: 2.5rem; align-items: center; padding-block: 2rem 4rem; }
+.abertura p { margin-top: 1.25rem; max-width: 34ch; font-size: 1.375rem; }
+.abertura .estado { color: var(--soft); font-size: 1.25rem; }
+.tela { display: block; width: 100%; max-width: 21rem; height: auto; margin-inline: auto; border-radius: 1.5rem; border: 1px solid var(--line); }
+
+.recursos { padding-block: 0 4.5rem; }
+.recursos dl { margin-top: 1.5rem; display: grid; column-gap: 3.5rem; }
+.recursos dl > div { padding-block: 1.25rem; border-top: 1px solid var(--line); }
+dd { margin-top: 0.35rem; color: var(--soft); }
+
+.google { background: var(--surface); border-block: 1px solid var(--line); padding-block: 4rem; }
+.google .intro { margin-top: 1.25rem; max-width: 60ch; }
+.partes { margin-top: 2.5rem; display: grid; gap: 2.25rem 3.5rem; }
+.partes p { margin-top: 0.75rem; }
+.partes ul { margin-top: 0.75rem; padding-left: 1.25rem; }
+.partes li + li { margin-top: 0.6rem; }
+.partes li::marker { color: var(--primary); }
+
+footer { padding-block: 2.5rem 3.5rem; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 0 2.5rem; align-items: center; }
+footer a { display: inline-flex; align-items: center; min-height: 3.75rem; overflow-wrap: anywhere; }
+footer span { color: var(--soft); }
+
+@media (min-width: 50rem) {
+  .abertura { grid-template-columns: 1.35fr 1fr; padding-block: 3rem 5rem; }
+  .recursos dl, .partes { grid-template-columns: 1fr 1fr; }
+}
+
+/* Política de Privacidade */
+.marca { color: inherit; text-decoration: none; }
+.politica { max-width: 44rem; margin-inline: auto; padding-block: 1.5rem 4rem; }
+.politica h1 { font-size: clamp(2rem, 1.6rem + 1.8vw, 2.6rem); }
+.politica h2 { margin-top: 3rem; }
+.politica p { margin-top: 1.1rem; }
+.politica ul { margin-top: 1rem; padding-left: 1.4rem; }
+.politica li + li { margin-top: 0.8rem; }
+.politica li::marker { color: var(--primary); }
+.politica code { font-size: 0.9em; overflow-wrap: anywhere; }
